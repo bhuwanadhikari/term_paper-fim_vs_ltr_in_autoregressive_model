@@ -1,0 +1,3 @@
+# FIM vs LTR Code Generation — Term Paper
+
+This repository accompanies a term paper written for the Machine Learning (1st semester) course at Universität Trier. The paper investigates two prompting strategies for code completion using **DeepSeekCoder-1.3B-base**: **Left-to-Right (LTR)**, where the model generates code given only a prefix, and **Fill-in-the-Middle (FIM)**, where a structured prefix + suffix are provided and the model fills the gap. Both strategies are evaluated on a subset of the **HumanEval Infilling** benchmark; the evaluation notebook (`deepseek_ltr_vs_fim_eval.ipynb`) reproduces all experiments, and the full write-up is in `term_paper.pdf`.
